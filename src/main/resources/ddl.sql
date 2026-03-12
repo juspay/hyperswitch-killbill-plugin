@@ -17,7 +17,7 @@
 
 /*! SET default_storage_engine=INNODB */;
 
-drop table if exists create table hyperswitch_payment_methods ;
+drop table if exists hyperswitch_payment_methods;
 create table hyperswitch_payment_methods (
   record_id serial
 , kb_account_id char(36) not null
